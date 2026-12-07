@@ -1,0 +1,5 @@
+data/reads/
+data/panel.fasta*
+work/
+results/*.json
+__pycache__/
