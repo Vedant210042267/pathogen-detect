@@ -73,12 +73,12 @@ depth, evenness 0.92.
 ## Running it
 
 Requires `bwa`, `bowtie2`, `samtools`, and Python with `pysam`,
-`numpy` and `matplotlib`:
+`numpy` and `matplotlib`. `environment.yml` pins the versions used for
+the results here:
 
 ```bash
-conda create -n cw1 -c conda-forge -c bioconda \
-    python=3.12 bwa bowtie2 samtools pysam numpy matplotlib
-conda activate cw1
+conda env create -f environment.yml
+conda activate pathogen-detect
 ```
 
 Then:
@@ -202,3 +202,7 @@ and sequenced as metagenomes. Reference genomes are NCBI RefSeq.
 - **Thresholds are fixed, not learned.** They are justified by the
   ablation rather than fitted, which is honest but leaves performance on
   the table.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
