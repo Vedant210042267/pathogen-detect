@@ -104,6 +104,12 @@ python pipeline.py figures
 Every step is re-runnable: completed downloads and alignments are
 reused, so a repeated run only does what is missing.
 
+The unit tests need no downloads and run in under a second:
+
+```bash
+python -m unittest test_pathogen_detect
+```
+
 ## Validation design
 
 Accuracy is measured on samples whose contents are known. Purely
